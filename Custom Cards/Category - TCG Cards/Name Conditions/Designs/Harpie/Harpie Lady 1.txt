@@ -1,6 +1,6 @@
 TECHNICAL----------------------------------------------------------------------
 
-Name: Harpie Lady
+Name: Harpie Lady 1
 Card Type: Monster
 Card Subtype(s): Effect
 Level: 4
@@ -26,6 +26,7 @@ COMMENTS-----------------------------------------------------------------------
 
 Card ID: 91932350
 Debut Set ID: RDS-EN017
+Edition: 1st Edition
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------

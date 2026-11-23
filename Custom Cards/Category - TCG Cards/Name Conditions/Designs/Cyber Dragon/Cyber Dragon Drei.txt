@@ -8,8 +8,8 @@ Attribute(s): LIGHT
 Monster Type(s): Machine
 Rules Text: (This card's name is also always treated as "Cyber Dragon" during a Duel.)
 ① When this card is Normal Summoned: You can make all "Cyber Dragon" you currently control become Level 5. You cannot Special Summon monsters the turn you activate this effect, except Machine monsters. ② If this card is banished: You can target 1 "Cyber Dragon" you control; it cannot be destroyed by battle or card effects this turn. 
-ATK: 400
-DEF: 1500
+ATK: 1800
+DEF: 800
 Last Updated: 18/11/2026
 
 
@@ -25,6 +25,7 @@ COMMENTS-----------------------------------------------------------------------
 
 Card ID: 59281922
 Debut Set ID: SDCR-EN002
+Edition: 1st Edition
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------

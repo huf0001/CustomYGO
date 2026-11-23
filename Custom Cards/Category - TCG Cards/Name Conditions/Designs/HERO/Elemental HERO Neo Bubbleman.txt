@@ -7,11 +7,11 @@ Level: 4
 Attribute(s): WATER
 Monster Type(s): Warrior
 Rules Text: (This card's name is also always treated as "Elemental HERO Bubbleman" during a Duel.)
-Must be Special Summoned with "Metamorphosis", using "Elemental HERO Bubbleman". ① After damage calculation, if this card battled a monster: Destroy that monster. ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳
+Must be Special Summoned with "Metamorphosis", using "Elemental HERO Bubbleman". ① After damage calculation, if this card battled a monster: Destroy that monster.
 Flavour Text: N/A
-ATK: 9999
-DEF: 9999
-Last Updated: DD/MM/YYYY
+ATK: 800
+DEF: 1200
+Last Updated: 18/11/2026
 
 
 CREATIVE-----------------------------------------------------------------------
@@ -26,6 +26,7 @@ COMMENTS-----------------------------------------------------------------------
 
 Card ID: 05285665
 Debut Set ID: SOI-EN004
+Edition: 1st Edition
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
