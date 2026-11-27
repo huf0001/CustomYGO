@@ -7,7 +7,7 @@ Level: 8
 Attribute(s): FIRE
 Monster Type(s): Dragon
 Rules Text: ① This card can attack all monsters your opponent controls, once each. ② This face-up monster is unaffected by Trap effects.
-Flavour Text: An ancient dragon from the era of the dinosaurs. All who have faced this creature go extinct.
+Flavour Text: An ancient dragon from the era of the dinosaurs. All who face this creature go extinct.
 ATK: 2900
 DEF: 2500
 Last Updated: 13/11/2026
