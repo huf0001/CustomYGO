@@ -23,7 +23,7 @@ Artwork: Created in GIMP using:
 
 COMMENTS-----------------------------------------------------------------------
 
-For Duelingbook: (This card is also always a Metal monster and DARK-Attribute.)
+For Duelingbook: (This card is also always treated as a Metal monster and DARK-Attribute.)
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
