@@ -47,6 +47,7 @@ Goat Format (39)
 		HUGO-EN035	Change of Alignment							(Spell/Normal)
 		HUGO-EN036	The Empty Nothing							(Monster/Normal)
 		HUGO-EN037	Ultimate Tyrant Dragon						(Monster/Effect)
+		HUGO-EN039	Thunder Whip								(Spell/Quick-Play/Equip)
 
 Gladiator Format (1)
 
