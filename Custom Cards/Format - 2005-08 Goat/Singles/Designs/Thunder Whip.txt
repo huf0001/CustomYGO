@@ -4,7 +4,7 @@ Name: Thunder Whip
 Card Type: Spell
 Card Subtype(s): Quick-Play/Equip
 Rules Text: Equip only to a WIND or Thunder monster. ① The equipped monster gains 300 ATK/DEF.
-Flavour Text: ????
+Flavour Text: When this whip is cracked, the winds blow and the heavens boom. Its wielder can command the storms themselves.
 Last Updated: 18/11/2026
 
 
@@ -14,13 +14,12 @@ Basis: Anime-accurate Electro-Whip.
 Flavour: ABCDEF
 Artwork: Created in GIMP using:
 ● Electro-Whip
-● A Harpie-related card?
-● A card showing a thunderstrike?
+● Mystical Space Typhoon
 
 
 COMMENTS-----------------------------------------------------------------------
 
-None
+For Duelingbook: (This card is also always treated as a Quick-Play Spell.)
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
