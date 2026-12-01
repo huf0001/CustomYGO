@@ -1,0 +1,51 @@
+TECHNICAL----------------------------------------------------------------------
+
+Name: Master of Dark Magic
+Card Type: Monster
+Card Subtype(s): Effect
+Level: 7
+Attribute(s): DARK
+Monster Type(s): Spellcaster
+Rules Text: (This card's name is also always treated as "Dark Magician".)
+① If your opponent controls a monster, you can Special Summon this card (from your hand) by Tributing 1 monster you conrol. ② Gains 200 ATK/DEF for each Spellcaster on the field or in the GYs. ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳
+Flavour Text: N/A
+ATK: 2500
+DEF: 2100
+Last Updated: 01/12/2026
+
+
+CREATIVE-----------------------------------------------------------------------
+
+Basis: Dark Magician (Arkana) + Dark Magician Girl (pre-release effect)
+Flavour: ABCDEF
+Artwork: Created in GIMP using:
+● Dark Magician (Arkana)
+● Dark Magical Circle
+
+
+COMMENTS-----------------------------------------------------------------------
+
+2026-12-01: Going with the name condition "This card's name is also always treated as "CARD NAME"." because I get the sense that Dark Magician (normal) and Dark Magician (Arkana) wouldn't want to go in the same deck, so you'd either run this one or the original, not both.
+
+
+PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: DD/MM/YYYY-------------------------------------------
+
+Name: ABCDEF
+Card Type: Monster/Spell/Trap
+Card Subtype(s): 
+	Pendulum/Normal/Evolution/Ritual/Fusion/Synchro/Xyz/Link/Flip/Gemini/Union/Toon/Tuner/Effect
+	Quick-Play/Equip/Continuous/Field/Ritual/Counter
+Level/Rank/Link Rating: 0
+Link Arrow(s): Top, Bottom, Left, Right, Top-Left, Top-Right, Bottom-Left, Bottom-Right
+Attribute(s): EARTH/WATER/FIRE/WIND/LIGHT/DARK/DIVINE
+Left Pendulum Scale: 0
+Right Pendulum Scale: 0
+Pendulum Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳
+Monster Type(s): ABCDEF
+(Monster) Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳
+Flavour Text: N/A
+ATK: 9999
+DEF: 9999
+Comments: None
