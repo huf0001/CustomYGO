@@ -15,12 +15,10 @@ Last Updated: 28/01/2026
 CREATIVE-----------------------------------------------------------------------
 
 Basis: Dual-Type Masked Dragon
-Flavour: Masked Dragon for Pyro and Dragon monsters
+Flavour: Masked Dragon for Thunder and Dragon monsters
 Artwork: Created in GIMP using:
-● Thunderspeed Summon, OR
-● Thunder Sea Horse, OR
-● Thunder kid + Thunder Seahorse, OR
-● Number 91: Thunder Spark Dragon
+● Thunderspeed Summon
+● 
 
 
 COMMENTS-----------------------------------------------------------------------
