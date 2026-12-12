@@ -7,8 +7,8 @@ Level: 7
 Attribute: FIRE
 Monster Type: Dragon
 Rules Text: ① If this card is Special Summoned from the GY: Until the end of the next turn, "Dragon Lord" monsters you control are unaffected by your opponents Spell effects. ② If this card destroys a monster by battle: You can Tribute this card; Special Summon 1 "Dragon Lord" monster from your GY, except "Black Flame Dragon Lord Horus".
-ATK: 2300
-DEF: 1600
+ATK: 2650
+DEF: 1700
 Last Updated: 12/12/2026
 
 
@@ -28,6 +28,8 @@ Horus the Black Flame Dragon LV6: ① This card is unaffected by Spell effects. 
 Horus the Black Flame Dragon LV8: Cannot be Normal Summoned/Set. Must be Special Summoned by "Horus the Black Flame Dragon LV6", and cannot be Special Summoned by other ways. ① During either player's turn, when a Spell Card is activated: You can negate the activation, and if you do, destroy it. You must control this face-up card to activate and to resolve this effect.
 
 12/12/2026: Alternate effects, for a LV8 version: ① If this card is Special Summoned from the GY: Until the end of the next turn, "Dragon Lord" monsters you control are unaffected by your opponents Spell effects. ② Once per turn, when a Spell Card is activated (Quick Effect): You can send 1 Equip Card you control to the GY; negate the activation, and if you do, destroy it.
+
+12/12/2026: Add 350 ATK / 100 DEF, since it's Level 7, i.e. halfway between Horus LV6 and Horus LV8? Or have it match LV6's stats if it's Level 6?
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
