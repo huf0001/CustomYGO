@@ -1,0 +1,47 @@
+TECHNICAL----------------------------------------------------------------------
+
+Name: Ultimate Dragon Lord Tyrannus
+Card Type: Monster
+Card Subtype(s): Effect
+Level: 8
+Attribute: FIRE
+Monster Type: Dragon
+Rules Text: ① If this card is Special Summoned from the GY: Until the end of the next turn, "Dragon Lord" monsters you control are unaffected by your opponents Trap effects. ② This card can attack all monsters your opponent controls, once each.
+ATK: 2900
+DEF: 2500
+Last Updated: 12/12/2026
+
+
+CREATIVE-----------------------------------------------------------------------
+
+Basis: Tyrant Dragon
+Flavour: Tyrant Dragon retrained for a Dragon Lords archetype.
+Artwork: Created in GIMP using:
+● Tyrant Dragon
+● Ruins of the Divine Dragon Lords
+
+
+COMMENTS-----------------------------------------------------------------------
+
+Tyrant Dragon: This card cannot be Special Summoned from the GY, unless you Tribute 1 Dragon monster. ① During your Battle Phase, if your opponent controls a monster after this card's first attack, this card can make a second attack. ② Negate any Trap effects that target this card on the field, and if you do, destroy that Trap.   
+
+
+PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: DD/MM/YYYY-------------------------------------------
+
+Name: ABCDEF
+Card Type: Monster/Spell/Trap
+Card Subtype(s): Normal / Effect / Fusion / Synchro / Xyz / Pendulum / Link / Flip / Gemini / Union / Toon / Tuner / Quick-Play / Equip / Continuous / Field / Ritual / Counter
+Level/Rank/Link Rating: 0
+Link Arrows: Top, Bottom, Left, Right, Top-Left, Top-Right, Bottom-Left, Bottom-Right
+Attribute: LIGHT/DARK/EARTH/WATER/FIRE/WIND/DIVINE
+Left Pendulum Scale: 0
+Right Pendulum Scale: 0
+Pendulum Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Monster Type: ABCDEF
+(Monster) Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Flavour Text: N/A
+ATK: 9999
+DEF: 9999
+Comments: None

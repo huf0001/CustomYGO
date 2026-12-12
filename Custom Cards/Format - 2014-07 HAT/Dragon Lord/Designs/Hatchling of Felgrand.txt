@@ -1,15 +1,15 @@
 TECHNICAL----------------------------------------------------------------------
 
-Name: Hatchling of the Dragon Lords
+Name: Hatchling of Felgrand
 Card Type: Monster
 Card Subtype(s): Tuner / Effect
 Level: 3
 Attribute: DARK
 Monster Type: Dragon
-Rules Text: ① If this card is Normal or Special Summoned: You can equip 1 "Dragon Lord" monster from your hand or GY to this card. ② During the End Phase, if this card is in the GY because it was sent there this turn: You can target 1 "Dragon Lord" monster in your GY, except "Hatchling of the Dragon Lords"; Special Summon it.
+Rules Text: ① If this card is Normal or Special Summoned: You can equip 1 "Dragon Lord" monster from your hand or GY to this card. ② Once per turn: You can discard 1 card or send 1 "Dragon Lord" card equipped to this card to the GY; add 1 "Felgrand" monster from your Deck to your hand.
 ATK: 1700
 DEF: 100
-Last Updated: 25/05/2025
+Last Updated: 12/12/2026
 
 
 CREATIVE-----------------------------------------------------------------------
@@ -29,8 +29,24 @@ Paladin of Felgrand: ① If this card is Normal or Special Summoned: You can equ
 
 Guardian of Felgrand: ① If this card is Normal or Special Summoned: You can equip 1 Level 7 or 8 Dragon-Type monster from your hand or Graveyard to this card. ② This card gains ATK and DEF equal to half the ATK and DEF of the monster equipped to it by this effect. ③ You can Tribute 1 monster and this card, then target 1 Level 7 or 8 Dragon-Type monster in your Graveyard; Special Summon it.
 
+12/12/2026: Needs a "one effect per turn, once per turn each" clause?
+
 
 PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: 25/05/2025-------------------------------------------
+
+Name: Hatchling of the Dragon Lords
+Card Type: Monster
+Card Subtype(s): Tuner / Effect
+Level: 3
+Attribute: DARK
+Monster Type: Dragon
+Rules Text: ① If this card is Normal or Special Summoned: You can equip 1 "Dragon Lord" monster from your hand or GY to this card. ② During the End Phase, if this card is in the GY because it was sent there this turn: You can target 1 "Dragon Lord" monster in your GY, except "Hatchling of the Dragon Lords"; Special Summon it.
+ATK: 1700
+DEF: 100
+Comments: Making the low-Level monsters Felgrand monsters, and the high-Level monsters Dragon Lord monsters.
+
 
 DATE: 14/05/2025-------------------------------------------
 

@@ -6,7 +6,7 @@ Card Subtype(s): Effect
 Level: 7
 Attribute: FIRE
 Monster Type: Dragon
-Rules Text: ① If this card is Special Summoned from the GY: You can target 1 "Dragon Lord" monster card in your Spell & Trap Zone; destroy it, and if you do, inflict damage to your opponent equal to its Level x 100, also this card gains that much ATK/DEF. ② If this card destroys a monster by battle: Inflict damage to your opponent equal to its Level/Rank x 200.
+Rules Text: ① If this card is Special Summoned from the GY: You can target 1 "Dragon Lord" Monster Card in your Spell & Trap Zone; destroy it, and if you do, inflict damage to your opponent equal to its Level x 100, also this card gains that much ATK/DEF. ② If this card destroys a monster by battle: Inflict damage to your opponent equal to its Level/Rank x 200.
 ATK: 2400
 DEF: 2000
 Last Updated: 25/05/2025

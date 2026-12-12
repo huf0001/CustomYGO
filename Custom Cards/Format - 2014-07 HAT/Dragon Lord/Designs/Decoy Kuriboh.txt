@@ -6,7 +6,7 @@ Card Subtype(s): Effect
 Level: 1
 Attribute: FIRE
 Monster Type: Dragon
-Rules Text: You can only use 1 effect of Decoy Kuriboh pwe turn, and only once that thurn. ① If a monster your opponent controls declares an attack: You can send this card from your hand or field to the GY, then target 1 Level 7 or higher Dragon monster in your GY; Special Summon it, and if you do, change the attack target to it and perform damage calculation. ② During your Main Phase: You can banish this card from your GY; send 1 Dragon monster from your Deck to your GY.
+Rules Text: You can only use 1 effect of Decoy Kuriboh per turn, and only once that turn. ① If a monster your opponent controls declares an attack: You can send this card from your hand or field to the GY, then target 1 Level 7 or higher Dragon monster in your GY; Special Summon it, and if you do, change the attack target to it and perform damage calculation. ② During your Main Phase: You can banish this card from your GY; send 1 Dragon monster from your Deck to your GY.
 ATK: 300
 DEF: 200
 Last Updated: 02/01/2026

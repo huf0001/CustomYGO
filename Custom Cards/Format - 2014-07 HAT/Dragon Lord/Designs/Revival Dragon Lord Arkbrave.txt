@@ -1,0 +1,47 @@
+TECHNICAL----------------------------------------------------------------------
+
+Name: Revival Dragon Lord Arkbrave
+Card Type: Monster
+Card Subtype(s): Effect
+Level: 7
+Attribute: LIGHT
+Monster Type: Dragon
+Rules Text: ① If this card is Special Summoned from the GY: You can target as many Spells/Traps your opponent controls as possible; destroy them, and if you do, inflict damage to your opponent equal to the number of Spells/Traps destroyed x 100, also this card gains that much ATK/DEF. ② Once per turn, during the End Phase, if this card is in the GY because it was sent there this turn: You can target 1 "Dragon Lord" monster in your GY, except "Revival Dragon Lord Arkbrave"; Special Summon it.
+ATK: 2400
+DEF: 2000
+Last Updated: 25/05/2025
+
+
+CREATIVE-----------------------------------------------------------------------
+
+Basis: Darkblaze Dragon
+Flavour: Darkblaze Dragon retrained for a Dragon Lords archetype.
+Artwork: Created in GIMP using:
+● Darkblaze Dragon
+● Ruins of the Divine Dragon Lords
+
+
+COMMENTS-----------------------------------------------------------------------
+
+Darkblaze Dragon: ① If this card is Special Summoned from the Graveyard: Its ATK and DEF become double its original ATK and DEF. ② If this card destroys a monster by battle and sends it to the Graveyard: Inflict damage to your opponent equal to that monster's original ATK.
+
+
+PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: DD/MM/YYYY-------------------------------------------
+
+Name: ABCDEF
+Card Type: Monster/Spell/Trap
+Card Subtype(s): Normal / Effect / Fusion / Synchro / Xyz / Pendulum / Link / Flip / Gemini / Union / Toon / Tuner / Quick-Play / Equip / Continuous / Field / Ritual / Counter
+Level/Rank/Link Rating: 0
+Link Arrows: Top, Bottom, Left, Right, Top-Left, Top-Right, Bottom-Left, Bottom-Right
+Attribute: LIGHT/DARK/EARTH/WATER/FIRE/WIND/DIVINE
+Left Pendulum Scale: 0
+Right Pendulum Scale: 0
+Pendulum Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Monster Type: ABCDEF
+(Monster) Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Flavour Text: N/A
+ATK: 9999
+DEF: 9999
+Comments: None

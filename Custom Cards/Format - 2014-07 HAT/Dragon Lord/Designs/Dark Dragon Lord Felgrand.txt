@@ -1,6 +1,6 @@
 TECHNICAL----------------------------------------------------------------------
 
-Name: Primordial Dragon Lord Felgrand
+Name: Dark Dragon Lord Felgrand
 Card Type: Monster
 Card Subtype(s): Effect
 Level: 8

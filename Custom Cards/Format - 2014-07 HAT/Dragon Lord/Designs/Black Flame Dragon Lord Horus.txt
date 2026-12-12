@@ -1,0 +1,51 @@
+TECHNICAL----------------------------------------------------------------------
+
+Name: Black Flame Dragon Lord Horus
+Card Type: Monster
+Card Subtype(s): Effect
+Level: 7
+Attribute: FIRE
+Monster Type: Dragon
+Rules Text: ① If this card is Special Summoned from the GY: Until the end of the next turn, "Dragon Lord" monsters you control are unaffected by your opponents Spell effects. ② If this card destroys a monster by battle: You can Tribute this card; Special Summon 1 "Dragon Lord" monster from your GY, except "Black Flame Dragon Lord Horus".
+ATK: 2300
+DEF: 1600
+Last Updated: 12/12/2026
+
+
+CREATIVE-----------------------------------------------------------------------
+
+Basis: Horus the Black Flame Dragon LV6 +/ Horus the Black Flame Dragon LV8
+Flavour: Horus the Black Flame Dragon LV6/8 retrained for a Dragon Lords archetype.
+Artwork: Created in GIMP using:
+● Horus the Black Flame Dragon LV6/8
+● Ruins of the Divine Dragon Lords
+
+
+COMMENTS-----------------------------------------------------------------------
+
+Horus the Black Flame Dragon LV6: ① This card is unaffected by Spell effects. ② During the End Phase, if this card destroyed a monster by battle this turn: You can send this face-up card to the Graveyard; Special Summon 1 "Horus the Black Flame Dragon LV8" from your hand or Deck.
+
+Horus the Black Flame Dragon LV8: Cannot be Normal Summoned/Set. Must be Special Summoned by "Horus the Black Flame Dragon LV6", and cannot be Special Summoned by other ways. ① During either player's turn, when a Spell Card is activated: You can negate the activation, and if you do, destroy it. You must control this face-up card to activate and to resolve this effect.
+
+12/12/2026: Alternate effects, for a LV8 version: ① If this card is Special Summoned from the GY: Until the end of the next turn, "Dragon Lord" monsters you control are unaffected by your opponents Spell effects. ② Once per turn, when a Spell Card is activated (Quick Effect): You can send 1 Equip Card you control to the GY; negate the activation, and if you do, destroy it.
+
+
+PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: DD/MM/YYYY-------------------------------------------
+
+Name: ABCDEF
+Card Type: Monster/Spell/Trap
+Card Subtype(s): Normal / Effect / Fusion / Synchro / Xyz / Pendulum / Link / Flip / Gemini / Union / Toon / Tuner / Quick-Play / Equip / Continuous / Field / Ritual / Counter
+Level/Rank/Link Rating: 0
+Link Arrows: Top, Bottom, Left, Right, Top-Left, Top-Right, Bottom-Left, Bottom-Right
+Attribute: LIGHT/DARK/EARTH/WATER/FIRE/WIND/DIVINE
+Left Pendulum Scale: 0
+Right Pendulum Scale: 0
+Pendulum Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Monster Type: ABCDEF
+(Monster) Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Flavour Text: N/A
+ATK: 9999
+DEF: 9999
+Comments: None

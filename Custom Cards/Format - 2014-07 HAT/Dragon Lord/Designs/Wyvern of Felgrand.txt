@@ -1,0 +1,47 @@
+TECHNICAL----------------------------------------------------------------------
+
+Name: Wyvern of Felgrand
+Card Type: Monster
+Card Subtype(s): Effect
+Level: 4
+Attribute: LIGHT/DARK
+Monster Type: Dragon
+Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+ATK: 1600
+DEF: 1000
+Last Updated: 12/12/2026
+
+
+CREATIVE-----------------------------------------------------------------------
+
+Basis: Eclipse Wyvern
+Flavour: Eclipse Wyvern retrained for a Dragon Lords archetype.
+Artwork: Created in GIMP using:
+● Eclipse Wyvern
+● Ruins of the Divine Dragon Lords
+
+
+COMMENTS-----------------------------------------------------------------------
+
+Eclipse Wyvern: ① If this card is sent to the GY: Banish 1 Level 7 or higher LIGHT or DARK Dragon monster from your Deck. If this card is banished from your GY: You can add the monster banished by this card's effect to your hand. 
+
+
+PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: DD/MM/YYYY-------------------------------------------
+
+Name: ABCDEF
+Card Type: Monster/Spell/Trap
+Card Subtype(s): Normal / Effect / Fusion / Synchro / Xyz / Pendulum / Link / Flip / Gemini / Union / Toon / Tuner / Quick-Play / Equip / Continuous / Field / Ritual / Counter
+Level/Rank/Link Rating: 0
+Link Arrows: Top, Bottom, Left, Right, Top-Left, Top-Right, Bottom-Left, Bottom-Right
+Attribute: LIGHT/DARK/EARTH/WATER/FIRE/WIND/DIVINE
+Left Pendulum Scale: 0
+Right Pendulum Scale: 0
+Pendulum Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Monster Type: ABCDEF
+(Monster) Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩
+Flavour Text: N/A
+ATK: 9999
+DEF: 9999
+Comments: None
