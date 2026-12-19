@@ -1,0 +1,49 @@
+TECHNICAL----------------------------------------------------------------------
+
+Name: Alchemy Dragon
+Card Type: Monster
+Card Subtype(s): Effect
+Level: 6
+Attribute(s): LIGHT
+Monster Type(s): Dragon
+Rules Text: You can only use effects ① and ③ of "Alchemy Dragon" once per turn each. ① When a card or effect is activated that would inflict effect damage to you (Quick Effect): You can Special Summon this card from your hand. ② If you would take effect damage, you gain that much LP instead. ③ When a card(s) you control is targeted by a card or effect (Quick Effect): You can discard 1 card; negate the activation, and if you do, destroy it.
+ATK: 2400
+DEF: 2000
+Last Updated: 18/12/2026
+
+
+CREATIVE-----------------------------------------------------------------------
+
+Basis: Prime Material Dragon
+Flavour: ABCDEF
+Artwork: Created in GIMP using:
+● Prime Material Dragon
+● 
+
+
+COMMENTS-----------------------------------------------------------------------
+
+Prime Material Dragon: ① Any effect that would inflict damage to a player increases their LP by the same amount, instead. ② When a card or effect is activated that would destroy a monster(s) on the field (Quick Effect): You can send 1 card from your hand to the GY; negate the activation, and if you do, destroy it.
+
+
+PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: DD/MM/YYYY-------------------------------------------
+
+Name: ABCDEF
+Card Type: Monster/Spell/Trap
+Card Subtype(s): 
+	Pendulum/Normal/Evolution/Ritual/Fusion/Synchro/Xyz/Link/Flip/Gemini/Union/Toon/Tuner/Effect
+	Quick-Play/Equip/Continuous/Field/Ritual/Counter
+Level/Rank/Link Rating: 0
+Link Arrow(s): Top, Bottom, Left, Right, Top-Left, Top-Right, Bottom-Left, Bottom-Right
+Attribute(s): EARTH/WATER/FIRE/WIND/LIGHT/DARK/DIVINE
+Left Pendulum Scale: 0
+Right Pendulum Scale: 0
+Pendulum Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳
+Monster Type(s): ABCDEF
+(Monster) Rules Text: ● ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑩ ⑪ ⑫ ⑬ ⑭ ⑮ ⑯ ⑰ ⑱ ⑲ ⑳
+Flavour Text: N/A
+ATK: 9999
+DEF: 9999
+Comments: None
