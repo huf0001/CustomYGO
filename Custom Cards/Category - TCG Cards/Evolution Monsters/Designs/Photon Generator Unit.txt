@@ -2,9 +2,9 @@ TECHNICAL----------------------------------------------------------------------
 
 Name: Photon Generator Unit
 Card Type: Spell
-Card Subtype(s): Quick-Play
+Card Subtype(s): Evolution/Quick-Play
 Rules Text: ① If you control 2 or more "Cyber Dragons": Tribute 1 "Cyber Dragon" you control; Evolution Summon 1 "Cyber Barrier Dragon", using 1 "Cyber Dragon" you control.
-Last Updated: 27/07/2026
+Last Updated: 19/12/2026
 
 
 CREATIVE-----------------------------------------------------------------------
@@ -22,6 +22,15 @@ Debut Set ID: SOI-EN045
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: 27/07/2026-------------------------------------------
+
+Name: Photon Generator Unit
+Card Type: Spell
+Card Subtype(s): Quick-Play
+Rules Text: ① If you control 2 or more "Cyber Dragons": Tribute 1 "Cyber Dragon" you control; Evolution Summon 1 "Cyber Barrier Dragon", using 1 "Cyber Dragon" you control.
+Comments: Adding Evolution as a Spell/Trap subtype.
+
 
 DATE: 31/01/2026-------------------------------------------
 

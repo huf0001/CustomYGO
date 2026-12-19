@@ -2,9 +2,9 @@ TECHNICAL----------------------------------------------------------------------
 
 Name: Magical Labyrinth
 Card Type: Spell
-Card Subtype(s): Normal
+Card Subtype(s): Evolution
 Rules Text: ① Evolution Summon 1 "Wall Shadow", using 1 "Labyrinth Wall" you control.
-Last Updated: 27/07/2026
+Last Updated: 19/12/2026
 
 
 CREATIVE-----------------------------------------------------------------------
@@ -22,6 +22,15 @@ Debut Set ID: SRL-059
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: 27/07/2026-------------------------------------------
+
+Name: Magical Labyrinth
+Card Type: Spell
+Card Subtype(s): Normal
+Rules Text: ① Evolution Summon 1 "Wall Shadow", using 1 "Labyrinth Wall" you control.
+Comments: Adding Evolution as a Spell/Trap subtype.
+
 
 DATE: 10/07/2026-------------------------------------------
 

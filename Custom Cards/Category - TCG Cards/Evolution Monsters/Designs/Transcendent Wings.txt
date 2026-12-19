@@ -2,9 +2,9 @@ TECHNICAL----------------------------------------------------------------------
 
 Name: Transcendent Wings
 Card Type: Spell
-Card Subtype(s): Quick-Play
+Card Subtype(s): Evolution/Quick-Play
 Rules Text: ① Send 2 cards from your hand to the GY; Evolution Summon 1 "Winged Kuriboh LV10" from your Extra Deck, using 1 "Winged Kuriboh" you control.
-Last Updated: 27/07/2026
+Last Updated: 19/12/2026
 
 
 CREATIVE-----------------------------------------------------------------------
@@ -22,6 +22,15 @@ Debut Set ID: CRV-EN045
 
 
 PREVIOUS VERSIONS--------------------------------------------------------------
+
+DATE: 27/07/2026-------------------------------------------
+
+Name: Transcendent Wings
+Card Type: Spell
+Card Subtype(s): Quick-Play
+Rules Text: ① Send 2 cards from your hand to the GY; Evolution Summon 1 "Winged Kuriboh LV10" from your Extra Deck, using 1 "Winged Kuriboh" you control.
+Comments: Adding Evolution as a Spell/Trap subtype.
+
 
 DATE: 31/01/2026-------------------------------------------
 
